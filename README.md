@@ -4,13 +4,17 @@ Simba is my real cat, and this animated desktop pet is based on him. I used his 
 
 ## Meet Simba
 
-These are photos of the real Simba that inspired the pet artwork:
+These photos of the real Simba inspired the pet artwork:
 
-![Simba sitting for a portrait](photos/simba-portrait.png)
+<table>
+  <tr>
+    <td align="center"><img src="photos/simba-portrait.png" width="220" alt="Simba sitting for a portrait"><br>Portrait</td>
+    <td align="center"><img src="photos/simba-garden.png" width="220" alt="Simba exploring the garden"><br>Garden</td>
+    <td align="center"><img src="photos/simba-nap.png" width="220" alt="Simba taking a nap"><br>Nap time</td>
+  </tr>
+</table>
 
-![Simba exploring the garden](photos/simba-garden.png)
-
-![Simba taking a nap](photos/simba-nap.png)
+### Simba as the desktop pet
 
 ![Simba as the desktop pet in Codex](photos/simba-in-codex.png)
 
@@ -18,7 +22,7 @@ These are photos of the real Simba that inspired the pet artwork:
 
 - `Codex-desktop/` is a ready-to-install local Codex pet pack (`pet.json` plus a 9-row transparent PNG atlas).
 - `ChatGPT-upload/` is the 11-row transparent PNG atlas for uploading as a ChatGPT custom pet.
-- `photos/` contains real photos of Simba, including a screenshot of him as the desktop pet.
+- `photos/` contains real photos of Simba, plus a screenshot of him as the desktop pet.
 
 ## Install in Codex desktop
 
@@ -29,4 +33,3 @@ Copy the whole `Codex-desktop` folder into your Codex pets folder and rename tha
 Upload `ChatGPT-upload/spritesheet.png` from Settings > Personalization > Pet > Upload pet.
 
 Share the ZIP file directly with friends.
-
